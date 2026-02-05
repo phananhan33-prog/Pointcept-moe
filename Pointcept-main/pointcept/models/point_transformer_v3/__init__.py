@@ -1,0 +1,3 @@
+from .point_transformer_v3m1_base import PointTransformerV3
+from .point_transformer_v3_moe import PointTransformerV3MoE
+from .point_transformer_v3m2_sonata import *
